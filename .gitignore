@@ -50,3 +50,6 @@ coverage/
 # Temporary folders
 tmp/
 temp/
+"db.sqlite3"  
+"*.sqlite3"  
+"*.db"  
